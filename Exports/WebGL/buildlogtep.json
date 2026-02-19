@@ -1,0 +1,11 @@
+{
+"Date": "12/02/2026 16:21:55",
+"UnityVersion": "2021.3.44f1",
+"com.unity.scriptablebuildpipeline": "1.21.9",
+"traceEvents": [
+{"name": "AssetDatabase.SaveAssets", "ph": "X", "dur": 975.1, "tid": 1, "ts": 183, "pid": 1}
+,{"name": "SwitchToBuildPlatform", "ph": "X", "dur": 17.5999999999998, "tid": 1, "ts": 3471, "pid": 1}
+,{"name": "RebuildSpriteAtlasCache", "ph": "X", "dur": 1.90000000000001, "tid": 1, "ts": 3531, "pid": 1}
+,{"name": "BuildPlayerScripts", "ph": "X", "dur": 3450896, "tid": 1, "ts": 3558, "pid": 1}
+]
+}
